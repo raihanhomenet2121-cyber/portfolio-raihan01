@@ -5,7 +5,7 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `965b656`
+- **Commit terakhir:** `6a939ee`
 - **Status website:** 🟢 Live (HTTP 200), deep-link SPA sudah diperbaiki
 
 ---
@@ -223,6 +223,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `6a939ee` | Fix deskripsi project Disaster Management: bukan Laravel, tapi Express.js + React + Supabase + Backblaze + Flutter (+ seeder khusus) |
 | 2026-12-13 | `965b656` | Fix 404 deep-link (`vercel.json` SPA rewrites); ganti foto profil; ubah summary → final-year Software Engineering student; +project "Kumpulan Doa Anak" (seeder + script) |
 | 2026-12-13 | `c8bd41b` | Foto profil muncul di Hero & About (Sanity-managed) |
 | 2026-08-23 | `b64f283` | 2 pengalaman organisasi baru, update LinkedIn, CV PDF berfungsi |
