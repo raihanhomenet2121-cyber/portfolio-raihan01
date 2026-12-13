@@ -5,8 +5,8 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `0f9482a`
-- **Status website:** 🟢 Live (HTTP 200), deep-link SPA sudah diperbaiki
+- **Commit terakhir:** `ed67998`
+- **Status website:** 🟢 Live (HTTP 200). ⚠️ Domain kustom `raizenhans.my.id` menunggu propagasi DNS Rumahweb; fallback `raihanportfolioweb.vercel.app` aktif
 
 ---
 
@@ -35,17 +35,19 @@
 ### Domain kustom: `raizenhans.my.id`
 
 - **Registrar:** Rumahweb (nameserver `nsid1–4.rumahweb.*`)
-- **Status:** ✅ **LIVE & terverifikasi** — Vercel: valid configuration untuk apex + `www`, SSL aktif; CORS Sanity sudah ditambahkan
-- **Record DNS (Rumahweb) — sudah terpasang:**
+- **Status:** ✅ Vercel: valid configuration untuk apex + `www`, SSL aktif; CORS Sanity sudah ditambahkan
+- ⚠️ **Isu propagasi DNS Rumahweb (per 13 Des 2026):** zona DNS Rumahweb **belum konsisten** — 2 dari 4 node NS (`103.253.213.3`, `107.170.170.91`) sudah benar (hanya 2 IP Vercel), tapi 2 node lain (`103.253.212.32`, `128.199.254.184`) **masih mengembalikan IP lama `103.52.110.10`**. Google/Cloudflare DoH sudah benar (cache TTL 3600). Penyebab: propagasi zona di cluster Rumahweb.
+- **Record DNS yang benar (Rumahweb):**
   - `A` `@` → `216.198.79.1`
   - `A` `@` → `64.29.17.1`
   - `CNAME` `www` → `effcacf271e7aa62.vercel-dns-017.com`
-  - A lama `103.52.110.10` sudah dihapus
-- **Catatan:** DNS lokal bisa masih meng-cache IP lama `103.52.110.10` sampai TTL (3600s) habis (≤1 jam)
+  - A lama `103.52.110.10` → **harus tidak ada** (masih muncul di 2 node)
+- **Fallback link yang PASTI jalan:** `https://raihanportfolioweb.vercel.app` (dibuat **melayani langsung**, bukan redirect, selama DNS belum stabil)
 - **Tes bypass cache:** `curl --resolve raizenhans.my.id:443:216.198.79.1 https://raizenhans.my.id/`
 - **Verifikasi:** `vercel domains verify raizenhans.my.id`
 - **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) dipakai project lain — dibiarkan
-- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` & `raihanportfolioweb.vercel.app` → **301 redirect** ke apex
+- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` → **301 redirect** ke apex. `raihanportfolioweb.vercel.app` → **serve langsung** (sementara, sebagai fallback)
+- **Solusi permanen bila zona Rumahweb tetap rusak:** ubah nameserver domain di Rumahweb ke `ns1.vercel-dns.com` & `ns2.vercel-dns.com` → Vercel kelola DNS penuh (perlu recreate record `oh.`; domain ini **tidak punya MX/email**)
 - **SEO:** `index.html` (title/description, canonical, OG/Twitter, `lang="en"`, theme-color `#151515`) + `public/robots.txt` + `public/sitemap.xml`
 - ⚠️ `public/sitemap.xml` perlu diperbarui manual kalau ada project baru
 
@@ -73,7 +75,7 @@ Dua akun berbeda yang **tidak boleh tertukar**:
 | Sanity Studio host | `raihan-portfolio` (appId `edocsfm58n8pjilq49ilsojk`) |
 | Vercel project | `raizen-cyber/raihan_portfolio_web` (`prj_Ntrwlc3Rg7VMdDV69Qyn1LBM1ygZ`) |
 
-CORS Sanity yang terdaftar: `https://raihanportfolioweb.vercel.app`, `http://localhost:5173`, `http://localhost:3333`.
+CORS Sanity yang terdaftar: `https://raizenhans.my.id`, `https://www.raizenhans.my.id`, `https://raihanportfolioweb.vercel.app`, `http://localhost:5173`, `http://localhost:3333`.
 
 ---
 
