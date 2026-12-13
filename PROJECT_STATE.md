@@ -5,7 +5,7 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `ed67998`
+- **Commit terakhir:** `242bb64`
 - **Status website:** 🟢 Live (HTTP 200). ⚠️ Domain kustom `raizenhans.my.id` menunggu propagasi DNS Rumahweb; fallback `raihanportfolioweb.vercel.app` aktif
 
 ---
@@ -243,6 +243,8 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `242bb64` | Catat isu propagasi DNS Rumahweb (IP lama masih di 2/4 node); `raihanportfolioweb.vercel.app` diubah jadi serve langsung sebagai fallback |
+| 2026-12-13 | `ed67998` | Update PROJECT_STATE (primary domain, redirects, SEO) |
 | 2026-12-13 | `0f9482a` | Primary domain `raizenhans.my.id` + redirect 301 (www & .vercel.app); meta/SEO baru (canonical, OG/Twitter) + robots.txt + sitemap.xml |
 | 2026-12-13 | `5623734` | ✅ Domain kustom `raizenhans.my.id` LIVE & terverifikasi (Vercel + DNS Rumahweb + SSL) |
 | 2026-12-13 | `677e1f8` | Setup domain kustom `raizenhans.my.id`: ditambahkan ke Vercel (apex + www) & CORS Sanity; DNS Rumahweb menunggu |
