@@ -1,0 +1,11 @@
+{"_id":"skillcat-cloud","_type":"skillCategory","name":"Cloud, Database & Storage","icon":"☁️","skills":["Supabase","Firebase","PostgreSQL","Backblaze","Cloudinary"],"order":2}
+{"_id":"skillcat-mobile","_type":"skillCategory","name":"Mobile & Desktop Development","icon":"🛡️","skills":["Flutter","Dart","Kotlin","Java","C#",".NET","WPF","Windows Forms"],"order":3}
+{"_id":"skillcat-iot","_type":"skillCategory","name":"IoT & Hardware","icon":"🔧","skills":["Arduino UNO","C++","IoT Development"],"order":4}
+{"_id":"skillcat-design","_type":"skillCategory","name":"Design & Productivity","icon":"📜","skills":["Figma","Git","GitHub","Visual Studio Code","Android Studio","Microsoft Office"],"order":5}
+{"_id":"prof-flutter-dart","_type":"proficiency","name":"Flutter & Dart","level":78,"order":6}
+{"_id":"prof-node-express","_type":"proficiency","name":"Node.js & Express","level":75,"order":7}
+{"_id":"prof-csharp","_type":"proficiency","name":"C# / .NET","level":75,"order":8}
+{"_id":"prof-uiux","_type":"proficiency","name":"UI/UX Design","level":75,"order":9}
+{"_id":"prof-postgresql","_type":"proficiency","name":"PostgreSQL","level":70,"order":10}
+{"_id":"prof-cpp","_type":"proficiency","name":"C++","level":68,"order":11}
+{"_id":"prof-python","_type":"proficiency","name":"Python","level":65,"order":12}

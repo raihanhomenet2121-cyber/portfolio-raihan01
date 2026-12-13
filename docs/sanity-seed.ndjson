@@ -39,13 +39,20 @@
 {"_id":"interest-cooking","_type":"interest","name":"Cooking","icon":"🍳","order":5}
 {"_id":"interest-music","_type":"interest","name":"Listening to Music","icon":"🎵","order":6}
 {"_id":"skillcat-web","_type":"skillCategory","name":"Web & Backend Development","icon":"⚔️","skills":["HTML","CSS","JavaScript","React","Next.js","Laravel","PHP","MySQL"],"order":1}
-{"_id":"skillcat-mobile","_type":"skillCategory","name":"Mobile & Desktop Development","icon":"🛡️","skills":["Flutter","Dart","Kotlin","Java","C#",".NET","WPF","Windows Forms"],"order":2}
-{"_id":"skillcat-iot","_type":"skillCategory","name":"IoT & Hardware","icon":"🔧","skills":["Arduino UNO","C++","IoT Development"],"order":3}
-{"_id":"skillcat-design","_type":"skillCategory","name":"Design & Productivity","icon":"📜","skills":["Figma","Git","GitHub","Visual Studio Code","Android Studio","Microsoft Office"],"order":4}
+{"_id":"skillcat-mobile","_type":"skillCategory","name":"Mobile & Desktop Development","icon":"🛡️","skills":["Flutter","Dart","Kotlin","Java","C#",".NET","WPF","Windows Forms"],"order":3}
+{"_id":"skillcat-iot","_type":"skillCategory","name":"IoT & Hardware","icon":"🔧","skills":["Arduino UNO","C++","IoT Development"],"order":4}
+{"_id":"skillcat-design","_type":"skillCategory","name":"Design & Productivity","icon":"📜","skills":["Figma","Git","GitHub","Visual Studio Code","Android Studio","Microsoft Office"],"order":5}
 {"_id":"prof-html-css","_type":"proficiency","name":"HTML & CSS","level":95,"order":1}
 {"_id":"prof-laravel","_type":"proficiency","name":"Laravel","level":85,"order":2}
 {"_id":"prof-react","_type":"proficiency","name":"React","level":85,"order":3}
 {"_id":"prof-javascript","_type":"proficiency","name":"JavaScript","level":85,"order":4}
 {"_id":"prof-php-mysql","_type":"proficiency","name":"PHP & MySQL","level":80,"order":5}
-{"_id":"prof-uiux","_type":"proficiency","name":"UI/UX Design","level":75,"order":6}
+{"_id":"prof-uiux","_type":"proficiency","name":"UI/UX Design","level":75,"order":9}
 {"_id":"project-doa-anak","_type":"project","title":"Kumpulan Doa Anak — Java Prayer & Sholawat Application","slug":{"_type":"slug","current":"kumpulan-doa-anak-java"},"numeral":"VIII","year":"2025","type":"Desktop Application","overview":"A Java desktop application that gathers a complete collection of everyday prayers (doa) for children together with a library of Sholawat, presented in a simple and child-friendly interface.","problem":"Children and parents needed an easy, portable reference for learning and reading daily prayers and Sholawat, without depending on bookmarks or an internet connection.","objectives":"Provide a complete, neatly organized collection of children's daily prayers and Sholawat inside a single, easy-to-navigate application.","role":"Java developer — designed the interface, structured the prayer and Sholawat data, and implemented the application logic.","process":"Developed with Java and its graphical user interface, organized the prayers and Sholawat into structured categories, and built a simple layout that is comfortable for children to use.","tech":["Java","Java Swing","NetBeans"],"featured":false,"order":8}
+{"_id":"skillcat-cloud","_type":"skillCategory","name":"Cloud, Database & Storage","icon":"☁️","skills":["Supabase","Firebase","PostgreSQL","Backblaze","Cloudinary"],"order":2}
+{"_id":"prof-flutter-dart","_type":"proficiency","name":"Flutter & Dart","level":78,"order":6}
+{"_id":"prof-node-express","_type":"proficiency","name":"Node.js & Express","level":75,"order":7}
+{"_id":"prof-csharp","_type":"proficiency","name":"C# / .NET","level":75,"order":8}
+{"_id":"prof-postgresql","_type":"proficiency","name":"PostgreSQL","level":70,"order":10}
+{"_id":"prof-cpp","_type":"proficiency","name":"C++","level":68,"order":11}
+{"_id":"prof-python","_type":"proficiency","name":"Python","level":65,"order":12}
