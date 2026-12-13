@@ -26,10 +26,23 @@
 | Layanan | URL |
 |---|---|
 | Website live | https://raihanportfolioweb.vercel.app |
+| **Domain kustom** | **https://raizenhans.my.id** ⏳ *(menunggu DNS Rumahweb)* |
 | Sanity Studio (CMS) | https://raihan-portfolio.sanity.studio |
 | GitHub repo | https://github.com/raihanhomenet2121-cyber/portfolio-raihan01 |
 | Vercel dashboard | https://vercel.com/raizen-cyber/raihan_portfolio_web |
 | Sanity manage | https://sanity.io/manage/project/ssll9tsi |
+
+### Domain kustom: `raizenhans.my.id`
+
+- **Registrar:** Rumahweb (nameserver `nsid1–4.rumahweb.*`)
+- **Status:** domain sudah ditambahkan ke Vercel (apex + `www`, project `raihan_portfolio_web`) dan CORS Sanity sudah ditambahkan → ⏳ **menunggu perubahan DNS di Rumahweb**
+- **Record DNS yang harus dipasang di Rumahweb:**
+  - `A` `@` → `216.198.79.1`
+  - `A` `@` → `64.29.17.1`
+  - `CNAME` `www` → `effcacf271e7aa62.vercel-dns-017.com.`
+  - hapus A lama `103.52.110.10` (parkir Rumahweb)
+- **Verifikasi setelah propagasi:** `vercel domains verify raizenhans.my.id`
+- **Alternatif:** ubah nameserver ke `ns1.vercel-dns.com` & `ns2.vercel-dns.com` (Vercel kelola DNS penuh)
 
 ---
 
