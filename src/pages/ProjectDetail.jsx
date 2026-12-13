@@ -88,8 +88,12 @@ export default function ProjectDetail() {
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
 
         <motion.div initial="hidden" animate="show" variants={fadeUp} className="mb-10">
-          <Link to="/" className="font-mono text-[11px] tracking-[0.25em] uppercase text-gold/60 hover:text-gold transition-colors inline-flex items-center gap-2">
-            ← Back to the Chronicles
+          <Link
+            to="/#projects"
+            className="group inline-flex items-center gap-3 px-5 py-3 rounded-full border border-gold/45 bg-obsidian/80 backdrop-blur font-display text-[11px] tracking-[0.22em] uppercase text-gold shadow-[0_0_22px_rgba(197,164,109,0.14)] hover:bg-gold hover:text-obsidian hover:border-gold hover:shadow-[0_0_30px_rgba(197,164,109,0.35)] transition-all duration-300"
+          >
+            <span className="text-base leading-none transition-transform duration-300 group-hover:-translate-x-1">←</span>
+            Back to the Royal Archives
           </Link>
         </motion.div>
 

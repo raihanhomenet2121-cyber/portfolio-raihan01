@@ -1,4 +1,4 @@
-import { createContext, useContext, lazy, Suspense } from 'react'
+import { createContext, useContext, lazy, Suspense, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import Hero from './sections/Hero'
@@ -36,6 +36,42 @@ function Home() {
       </Suspense>
     </main>
   )
+}
+
+/**
+ * ScrollToHash — after navigating to `/#<section>` (e.g. from a project detail
+ * page), scroll to that section once it has mounted. Home sections are lazy,
+ * so retry briefly until the target element exists.
+ */
+function ScrollToHash() {
+  const { pathname, hash, key } = useLocation()
+
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo({ top: 0, behavior: 'auto' })
+      return
+    }
+    const id = hash.replace('#', '')
+    let tries = 0
+    let timer
+
+    const tick = () => {
+      const el = document.getElementById(id)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      } else if (tries < 30) {
+        tries += 1
+        timer = setTimeout(tick, 100)
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      }
+    }
+
+    timer = setTimeout(tick, 60)
+    return () => clearTimeout(timer)
+  }, [pathname, hash, key])
+
+  return null
 }
 
 function AnimatedRoutes() {
@@ -100,6 +136,7 @@ export default function App() {
       <BrowserRouter>
         <div className="min-h-screen bg-obsidian relative">
           <AnimatedBackground />
+          <ScrollToHash />
           <Navbar />
           <AnimatedRoutes />
           <Footer />
