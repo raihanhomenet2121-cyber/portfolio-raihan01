@@ -10,10 +10,6 @@ export default function Footer() {
             className="text-gray-500 hover:text-white text-sm transition-colors">
             GitHub
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
-            className="text-gray-500 hover:text-white text-sm transition-colors">
-            LinkedIn
-          </a>
         </div>
       </div>
     </footer>

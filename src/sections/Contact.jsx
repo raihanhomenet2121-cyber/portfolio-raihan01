@@ -13,7 +13,7 @@ export default function Contact() {
 
   const channels = [
     { icon: '✉️', label: 'Email', value: profile?.email ?? 'raihanhornenet@gmail.com', href: `mailto:${profile?.email ?? 'raihanhornenet@gmail.com'}` },
-    { icon: '💼', label: 'LinkedIn', value: 'muhammad-raihan-nugraha', href: profile?.linkedin ?? 'https://www.linkedin.com/in/muhammad-raihan-nugraha-498446406/' },
+    ...(profile?.linkedin ? [{ icon: '💼', label: 'LinkedIn', value: 'View Profile', href: profile.linkedin }] : []),
     { icon: '📸', label: 'Instagram', value: '@raihngrh', href: profile?.instagram ?? 'https://instagram.com/raihngrh' },
   ].filter(c => c.value && c.href)
 
