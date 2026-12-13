@@ -5,7 +5,7 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `6a939ee`
+- **Commit terakhir:** `4b52c18`
 - **Status website:** 🟢 Live (HTTP 200), deep-link SPA sudah diperbaiki
 
 ---
@@ -96,10 +96,10 @@ Semua tipe punya field `order` (urutan tampil) dan `_id` dokumen.
 | `organization` | 9 | The Guild (Leadership) |
 | `education` | 5 | Academic Record di About |
 | `interest` | 6 | Beyond the Kingdom |
-| `skillCategory` | 4 | The Arsenal |
-| `proficiency` | 6 | bar skill |
+| `skillCategory` | 5 | The Arsenal |
+| `proficiency` | 12 | bar skill |
 
-**Total dokumen: 51.**
+**Total dokumen: 58.**
 
 ### Daftar project (urutan live)
 
@@ -223,6 +223,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `4b52c18` | The Arsenal: +kategori "Cloud, Database & Storage" (Supabase, Firebase, PostgreSQL, Backblaze, Cloudinary); Technical Proficiency: +PostgreSQL 70, Flutter & Dart, Node.js & Express, C#/.NET, C++, Python |
 | 2026-12-13 | `6a939ee` | Fix deskripsi project Disaster Management: bukan Laravel, tapi Express.js + React + Supabase + Backblaze + Flutter (+ seeder khusus) |
 | 2026-12-13 | `965b656` | Fix 404 deep-link (`vercel.json` SPA rewrites); ganti foto profil; ubah summary → final-year Software Engineering student; +project "Kumpulan Doa Anak" (seeder + script) |
 | 2026-12-13 | `c8bd41b` | Foto profil muncul di Hero & About (Sanity-managed) |
