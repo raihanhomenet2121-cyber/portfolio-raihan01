@@ -6,7 +6,7 @@
 
 - **Terakhir diperbarui:** 13 Desember 2026
 - **Commit terakhir:** `242bb64`
-- **Status website:** 🟢 Live (HTTP 200). ⚠️ Domain kustom `raizenhans.my.id` menunggu propagasi DNS Rumahweb; fallback `raihanportfolioweb.vercel.app` aktif
+- **Status website:** 🟢 Live (HTTP 200) — `raizenhans.my.id` + `www` + deep-link + `cv.pdf` + `sitemap.xml` semua OK
 
 ---
 
@@ -34,23 +34,17 @@
 
 ### Domain kustom: `raizenhans.my.id`
 
-- **Registrar:** Rumahweb (nameserver `nsid1–4.rumahweb.*`)
-- **Status:** ✅ Vercel: valid configuration untuk apex + `www`, SSL aktif; CORS Sanity sudah ditambahkan
-- ⚠️ **Isu propagasi DNS Rumahweb (per 13 Des 2026):** zona DNS Rumahweb **belum konsisten** — 2 dari 4 node NS (`103.253.213.3`, `107.170.170.91`) sudah benar (hanya 2 IP Vercel), tapi 2 node lain (`103.253.212.32`, `128.199.254.184`) **masih mengembalikan IP lama `103.52.110.10`**. Google/Cloudflare DoH sudah benar (cache TTL 3600). Penyebab: propagasi zona di cluster Rumahweb.
-- **Record DNS yang benar (Rumahweb):**
+- **Registrar:** Rumahweb (nameserver `nsid1–4.rumahweb.*` — **tetap dipakai**, tidak perlu pindah NS)
+- **Status:** ✅ **LIVE penuh & terverifikasi** — apex `200`, `www`+`.vercel.app` `301 → apex`, SSL aktif, CORS Sanity aktif. **Cukup pakai record A/CNAME di Rumahweb (tanpa ubah nameserver).**
+- **Record DNS aktif (Rumahweb):**
   - `A` `@` → `216.198.79.1`
   - `A` `@` → `64.29.17.1`
   - `CNAME` `www` → `effcacf271e7aa62.vercel-dns-017.com`
-  - A lama `103.52.110.10` → **harus tidak ada** (masih muncul di 2 node)
-- **Fallback link yang PASTI jalan:** `https://raihanportfolioweb.vercel.app` (dibuat **melayani langsung**, bukan redirect, selama DNS belum stabil)
-- **Tes bypass cache:** `curl --resolve raizenhans.my.id:443:216.198.79.1 https://raizenhans.my.id/`
+  - ✅ A lama `103.52.110.10` **sudah terhapus dari semua node** (isu propagasi tuntas 13 Des 2026)
 - **Verifikasi:** `vercel domains verify raizenhans.my.id`
 - **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) hanya halaman **default nginx** (bukan project aktif) — diabaikan
-- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` → **301 redirect** ke apex. `raihanportfolioweb.vercel.app` → **serve langsung** (sementara, sebagai fallback)
-- **KEPUTUSAN (13 Des 2026):** pindahkan DNS ke Vercel. **Pending — menunggu user** ubah nameserver di Rumahweb → `ns1.vercel-dns.com` & `ns2.vercel-dns.com`
-  - Zona DNS Vercel **sudah siap**: `ALIAS @` → `effcacf271e7aa62.vercel-dns-017.com`, `ALIAS *` → `cname.vercel-dns-017.com`, CAA (letsencrypt/sectigo/pki.goog)
-  - Domain **tanpa MX/email** → aman pindah NS
-  - Setelah NS propagasi: verifikasi `vercel domains verify raizenhans.my.id`; opsi pulihkan `raihanportfolioweb.vercel.app` → 301 ke apex
+- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` & `raihanportfolioweb.vercel.app` → **301 redirect** ke apex
+- **Catatan:** pindah nameserver ke Vercel **TIDAK diperlukan** (opsi ini hanya cadangan bila zona Rumahweb bermasalah lagi). Zona DNS Vercel sudah siap (ALIAS `@` + wildcard + CAA) bila kelak dibutuhkan.
 - **SEO:** `index.html` (title/description, canonical, OG/Twitter, `lang="en"`, theme-color `#151515`) + `public/robots.txt` + `public/sitemap.xml`
 - ⚠️ `public/sitemap.xml` perlu diperbarui manual kalau ada project baru
 
@@ -246,6 +240,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | — | ✅ DNS Rumahweb tuntas: `103.52.110.10` terhapus dari semua node; `raizenhans.my.id` LIVE (200) tanpa ubah nameserver; `www` & `.vercel.app` → 301 apex |
 | 2026-12-13 | `242bb64` | Catat isu propagasi DNS Rumahweb (IP lama masih di 2/4 node); `raihanportfolioweb.vercel.app` diubah jadi serve langsung sebagai fallback |
 | 2026-12-13 | — | Keputusan: pindahkan nameserver domain ke Vercel (`ns1/ns2.vercel-dns.com`) untuk menuntaskan masalah DNS Rumahweb |
 | 2026-12-13 | `ed67998` | Update PROJECT_STATE (primary domain, redirects, SEO) |
