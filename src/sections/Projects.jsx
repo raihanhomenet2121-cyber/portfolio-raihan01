@@ -33,10 +33,13 @@ function TechTags({ tech }) {
   )
 }
 
-function ReadSeal() {
+function DetailButton({ className = '' }) {
   return (
-    <span className="inline-flex items-center gap-2 mt-5 font-display text-[10px] tracking-[0.25em] uppercase text-gold/0 group-hover:text-gold transition-colors duration-300">
-      Open the Archive <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+    <span
+      className={`inline-flex items-center gap-2 mt-5 self-start px-4 py-2 rounded-full border border-gold/45 bg-obsidian/70 font-display text-[10px] tracking-[0.22em] uppercase text-gold group-hover:bg-gold group-hover:text-obsidian group-hover:border-gold group-hover:shadow-[0_0_22px_rgba(197,164,109,0.30)] transition-all duration-300 ${className}`}
+    >
+      View Detail
+      <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
     </span>
   )
 }
@@ -109,7 +112,7 @@ export default function Projects() {
                   {featured.overview}
                 </p>
                 <TechTags tech={featured.tech} />
-                <ReadSeal />
+                <DetailButton />
               </div>
 
               <div className="border-l border-gold/15 pl-6 hidden lg:block">
@@ -159,7 +162,7 @@ export default function Projects() {
                   {p.overview}
                 </p>
                 <TechTags tech={p.tech} />
-                <ReadSeal />
+                <DetailButton />
               </OrnamentalFrame>
             </Link>
           </motion.div>

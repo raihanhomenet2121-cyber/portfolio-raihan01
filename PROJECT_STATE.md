@@ -247,7 +247,8 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
-| 2026-12-13 | _(ini)_ | 🧭 Navbar kini berfungsi juga di halaman detail project (link mengarah ke section di home, bukan hash mati); tombol Back diperjelas + diarahkan ke section **Royal Archives** (`/#projects`); tambah `ScrollToHash` (scroll ke section setelah Home ter-mount) & scroll-to-top saat pindah halaman |
+| 2026-12-13 | _(ini)_ | 🔘 Tiap banner/kartu project (featured + grid) kini punya tombol **"View Detail"** yang selalu terlihat (dulu label hanya muncul saat hover) |
+| 2026-12-13 | `30a5802` | 🧭 Navbar berfungsi juga di halaman detail project; tombol Back diperjelas + diarahkan ke section `/#projects`; `ScrollToHash` + scroll-to-top |
 | 2026-12-13 | `55a8d33` | ✅ `portfolio.raizenhans.my.id` LIVE & verified (CNAME Rumahweb + SSL). Redirect 301 dari apex ditahan sementara (negative-cache DNS). Tambah `LINKS.md` |
 | 2026-12-13 | `229a244` | 🆕 Domain utama dipindah ke `portfolio.raizenhans.my.id`: ditambahkan di Vercel (+`www.portfolio`→301), CORS Sanity, canonical/OG/sitemap diarahkan ke domain baru. Pending: CNAME Rumahweb |
 | 2026-12-13 | `fa77b86` | ✅ DNS Rumahweb tuntas: `103.52.110.10` terhapus dari semua node; `raizenhans.my.id` LIVE (200) tanpa ubah nameserver; `www` & `.vercel.app` → 301 apex |
