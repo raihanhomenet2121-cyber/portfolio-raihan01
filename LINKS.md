@@ -9,9 +9,9 @@
 
 | Peran | URL | Status |
 |---|---|---|
-| **Domain utama** | **https://portfolio.raizenhans.my.id** | ⏳ menunggu CNAME `portfolio` di Rumahweb |
-| Varian www (domain utama) | https://www.portfolio.raizenhans.my.id | → 301 ke portfolio.raizenhans.my.id |
-| **Main domain (aktif sekarang)** | **https://raizenhans.my.id** | ✅ live (200) |
+| **Domain utama** | **https://portfolio.raizenhans.my.id** | ✅ live & verified (SSL aktif) |
+| Varian www (domain utama) | https://www.portfolio.raizenhans.my.id | ⏳ belum (record DNS belum dibuat) |
+| Main domain (apex) | https://raizenhans.my.id | ✅ live (200) |
 | Varian www (apex) | https://www.raizenhans.my.id | → 301 ke raizenhans.my.id |
 | Link default Vercel | https://raihanportfolioweb.vercel.app | → 301 ke raizenhans.my.id |
 | Halaman detail project | `https://<domain>/project/<slug>` | contoh di bawah |
@@ -101,8 +101,8 @@ npm run studio:deploy # deploy Studio (kalau ubah schema)
 | A | `@` | `216.198.79.1` | ✅ ada |
 | A | `@` | `64.29.17.1` | ✅ ada |
 | CNAME | `www` | `effcacf271e7aa62.vercel-dns-017.com` | ✅ ada |
-| CNAME | `portfolio` | `effcacf271e7aa62.vercel-dns-017.com` | ⏳ **belum** |
-| CNAME | `www.portfolio` | `effcacf271e7aa62.vercel-dns-017.com` | ⏳ **belum** |
+| CNAME | `portfolio` | `effcacf271e7aa62.vercel-dns-017.com` | ✅ ada (live) |
+| CNAME | `www.portfolio` | `effcacf271e7aa62.vercel-dns-017.com` | ⏳ belum |
 
 **IP edge Vercel (bila perlu A):** `216.198.79.1` · `64.29.17.1`
 **Target CNAME Vercel (alternatif):** `cname.vercel-dns.com`
