@@ -6,7 +6,7 @@
 
 - **Terakhir diperbarui:** 13 Desember 2026
 - **Commit terakhir:** `fa77b86`
-- **Status website:** 🟢 Live (HTTP 200) — `raizenhans.my.id` + `www` + deep-link + `cv.pdf` + `sitemap.xml` semua OK
+- **Status website:** 🟢 Live (HTTP 200). 🆕 Alamat utama diarahkan ke `portfolio.raizenhans.my.id` (menunggu record CNAME di Rumahweb); `raizenhans.my.id` tetap melayani selama transisi
 
 ---
 
@@ -25,27 +25,34 @@
 
 | Layanan | URL |
 |---|---|
-| Website live | https://raihanportfolioweb.vercel.app |
-| **Domain kustom** | **https://raizenhans.my.id** ✅ *Live & terverifikasi* |
+| **Domain kustom (UTAMA)** | **https://portfolio.raizenhans.my.id** ⏳ *(menunggu record CNAME di Rumahweb)* |
+| Domain kustom (lama) | https://raizenhans.my.id ✅ *live* (akan 301 → portfolio) |
+| Website live (Vercel) | https://raihanportfolioweb.vercel.app |
 | Sanity Studio (CMS) | https://raihan-portfolio.sanity.studio |
 | GitHub repo | https://github.com/raihanhomenet2121-cyber/portfolio-raihan01 |
 | Vercel dashboard | https://vercel.com/raizen-cyber/raihan_portfolio_web |
 | Sanity manage | https://sanity.io/manage/project/ssll9tsi |
 
-### Domain kustom: `raizenhans.my.id`
+### Domain kustom
 
 - **Registrar:** Rumahweb (nameserver `nsid1–4.rumahweb.*` — **tetap dipakai**, tidak perlu pindah NS)
-- **Status:** ✅ **LIVE penuh & terverifikasi** — apex `200`, `www`+`.vercel.app` `301 → apex`, SSL aktif, CORS Sanity aktif. **Cukup pakai record A/CNAME di Rumahweb (tanpa ubah nameserver).**
-- **Record DNS aktif (Rumahweb):**
+- **Primary domain (BARU, 13 Des 2026):** `portfolio.raizenhans.my.id`
+  - `www.portfolio.raizenhans.my.id` → **301** → `portfolio.raizenhans.my.id`
+  - `raizenhans.my.id` (apex), `www.raizenhans.my.id`, `raihanportfolioweb.vercel.app` → **301** → `portfolio.raizenhans.my.id`
+  - ⏳ **Pending:** record CNAME di Rumahweb belum ditambah user
+  - **DNS yang perlu ditambah di Rumahweb:**
+    - `CNAME` `portfolio` → `effcacf271e7aa62.vercel-dns-017.com`
+    - `CNAME` `www.portfolio` → `effcacf271e7aa62.vercel-dns-017.com`
+  - **Verifikasi:** `vercel domains verify portfolio.raizenhans.my.id`
+  - CORS Sanity: ✅ sudah ditambah untuk `portfolio.` + `www.portfolio.`
+- **Record DNS lama (Rumahweb) — tetap valid:**
   - `A` `@` → `216.198.79.1`
   - `A` `@` → `64.29.17.1`
   - `CNAME` `www` → `effcacf271e7aa62.vercel-dns-017.com`
   - ✅ A lama `103.52.110.10` **sudah terhapus dari semua node** (isu propagasi tuntas 13 Des 2026)
-- **Verifikasi:** `vercel domains verify raizenhans.my.id`
 - **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) hanya halaman **default nginx** (bukan project aktif) — diabaikan
-- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` & `raihanportfolioweb.vercel.app` → **301 redirect** ke apex
-- **Catatan:** pindah nameserver ke Vercel **TIDAK diperlukan** (opsi ini hanya cadangan bila zona Rumahweb bermasalah lagi). Zona DNS Vercel sudah siap (ALIAS `@` + wildcard + CAA) bila kelak dibutuhkan.
-- **SEO:** `index.html` (title/description, canonical, OG/Twitter, `lang="en"`, theme-color `#151515`) + `public/robots.txt` + `public/sitemap.xml`
+- **Catatan:** pindah nameserver ke Vercel **TIDAK diperlukan** (opsi cadangan bila zona Rumahweb bermasalah lagi). Zona DNS Vercel sudah siap (ALIAS `@` + wildcard + CAA).
+- **SEO:** `index.html` (canonical/OG → `portfolio.raizenhans.my.id`) + `public/robots.txt` + `public/sitemap.xml` (semua URL sudah diarahkan ke domain baru)
 - ⚠️ `public/sitemap.xml` perlu diperbarui manual kalau ada project baru
 
 ---
@@ -240,6 +247,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `4e60715` | 🆕 Domain utama dipindah ke `portfolio.raizenhans.my.id`: ditambahkan di Vercel (+`www.portfolio`→301), CORS Sanity, canonical/OG/sitemap diarahkan ke domain baru. Pending: CNAME Rumahweb |
 | 2026-12-13 | `fa77b86` | ✅ DNS Rumahweb tuntas: `103.52.110.10` terhapus dari semua node; `raizenhans.my.id` LIVE (200) tanpa ubah nameserver; `www` & `.vercel.app` → 301 apex |
 | 2026-12-13 | `242bb64` | Catat isu propagasi DNS Rumahweb (IP lama masih di 2/4 node); `raihanportfolioweb.vercel.app` diubah jadi serve langsung sebagai fallback |
 | 2026-12-13 | — | Keputusan: pindahkan nameserver domain ke Vercel (`ns1/ns2.vercel-dns.com`) untuk menuntaskan masalah DNS Rumahweb |
