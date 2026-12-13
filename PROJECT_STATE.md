@@ -5,7 +5,7 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `5623734`
+- **Commit terakhir:** `0f9482a`
 - **Status website:** 🟢 Live (HTTP 200), deep-link SPA sudah diperbaiki
 
 ---
@@ -45,6 +45,9 @@
 - **Tes bypass cache:** `curl --resolve raizenhans.my.id:443:216.198.79.1 https://raizenhans.my.id/`
 - **Verifikasi:** `vercel domains verify raizenhans.my.id`
 - **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) dipakai project lain — dibiarkan
+- **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` & `raihanportfolioweb.vercel.app` → **301 redirect** ke apex
+- **SEO:** `index.html` (title/description, canonical, OG/Twitter, `lang="en"`, theme-color `#151515`) + `public/robots.txt` + `public/sitemap.xml`
+- ⚠️ `public/sitemap.xml` perlu diperbarui manual kalau ada project baru
 
 ---
 
@@ -238,6 +241,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `0f9482a` | Primary domain `raizenhans.my.id` + redirect 301 (www & .vercel.app); meta/SEO baru (canonical, OG/Twitter) + robots.txt + sitemap.xml |
 | 2026-12-13 | `5623734` | ✅ Domain kustom `raizenhans.my.id` LIVE & terverifikasi (Vercel + DNS Rumahweb + SSL) |
 | 2026-12-13 | `677e1f8` | Setup domain kustom `raizenhans.my.id`: ditambahkan ke Vercel (apex + www) & CORS Sanity; DNS Rumahweb menunggu |
 | 2026-12-13 | `df55da5` | Hapus URL LinkedIn (Contact, Footer, data profil). Channel LinkedIn kini tampil hanya jika diisi di Sanity |
