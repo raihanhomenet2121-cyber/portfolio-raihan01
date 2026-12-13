@@ -59,7 +59,7 @@ export default function About() {
             </p>
             <p className="text-parchment/85 leading-relaxed text-[15px]">
               {profile?.summary ??
-                'Fresh graduate majoring in Software Engineering (RPL) from SMKN 1 Cimahi with strong achievements and dedication to technology.'}
+                'Final-year (Grade 12 / 3rd-year) Software Engineering student at SMK Negeri 1 Cimahi with a solid academic record as a top student and overall academic champion, combined with leadership experience as a former student council president (OSIS).'}
             </p>
 
             <div className="gold-rule my-7" />
