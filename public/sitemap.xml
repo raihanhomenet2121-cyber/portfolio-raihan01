@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://raizenhans.my.id/</loc>
+    <loc>https://portfolio.raizenhans.my.id/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/disaster-management-logistics-system</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/disaster-management-logistics-system</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/mobile-health-management-system</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/mobile-health-management-system</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/interactive-chess-game</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/interactive-chess-game</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/school-management-mobile-app</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/school-management-mobile-app</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/pastry-cafe-pos</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/pastry-cafe-pos</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/ramen-restaurant-pos</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/ramen-restaurant-pos</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/iot-museum-painting-security</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/iot-museum-painting-security</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raizenhans.my.id/project/kumpulan-doa-anak-java</loc>
+    <loc>https://portfolio.raizenhans.my.id/project/kumpulan-doa-anak-java</loc>
     <priority>0.8</priority>
   </url>
 </urlset>

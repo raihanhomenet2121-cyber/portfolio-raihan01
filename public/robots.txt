@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://raizenhans.my.id/sitemap.xml
+Sitemap: https://portfolio.raizenhans.my.id/sitemap.xml
