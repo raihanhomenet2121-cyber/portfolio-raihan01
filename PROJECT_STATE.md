@@ -45,9 +45,12 @@
 - **Fallback link yang PASTI jalan:** `https://raihanportfolioweb.vercel.app` (dibuat **melayani langsung**, bukan redirect, selama DNS belum stabil)
 - **Tes bypass cache:** `curl --resolve raizenhans.my.id:443:216.198.79.1 https://raizenhans.my.id/`
 - **Verifikasi:** `vercel domains verify raizenhans.my.id`
-- **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) dipakai project lain — dibiarkan
+- **Subdomain lain:** `oh.raizenhans.my.id` (A → `103.52.110.10`) hanya halaman **default nginx** (bukan project aktif) — diabaikan
 - **Primary domain:** `raizenhans.my.id` (apex). `www.raizenhans.my.id` → **301 redirect** ke apex. `raihanportfolioweb.vercel.app` → **serve langsung** (sementara, sebagai fallback)
-- **Solusi permanen bila zona Rumahweb tetap rusak:** ubah nameserver domain di Rumahweb ke `ns1.vercel-dns.com` & `ns2.vercel-dns.com` → Vercel kelola DNS penuh (perlu recreate record `oh.`; domain ini **tidak punya MX/email**)
+- **KEPUTUSAN (13 Des 2026):** pindahkan DNS ke Vercel. **Pending — menunggu user** ubah nameserver di Rumahweb → `ns1.vercel-dns.com` & `ns2.vercel-dns.com`
+  - Zona DNS Vercel **sudah siap**: `ALIAS @` → `effcacf271e7aa62.vercel-dns-017.com`, `ALIAS *` → `cname.vercel-dns-017.com`, CAA (letsencrypt/sectigo/pki.goog)
+  - Domain **tanpa MX/email** → aman pindah NS
+  - Setelah NS propagasi: verifikasi `vercel domains verify raizenhans.my.id`; opsi pulihkan `raihanportfolioweb.vercel.app` → 301 ke apex
 - **SEO:** `index.html` (title/description, canonical, OG/Twitter, `lang="en"`, theme-color `#151515`) + `public/robots.txt` + `public/sitemap.xml`
 - ⚠️ `public/sitemap.xml` perlu diperbarui manual kalau ada project baru
 
@@ -244,6 +247,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 | Tanggal | Commit | Perubahan |
 |---|---|---|
 | 2026-12-13 | `242bb64` | Catat isu propagasi DNS Rumahweb (IP lama masih di 2/4 node); `raihanportfolioweb.vercel.app` diubah jadi serve langsung sebagai fallback |
+| 2026-12-13 | — | Keputusan: pindahkan nameserver domain ke Vercel (`ns1/ns2.vercel-dns.com`) untuk menuntaskan masalah DNS Rumahweb |
 | 2026-12-13 | `ed67998` | Update PROJECT_STATE (primary domain, redirects, SEO) |
 | 2026-12-13 | `0f9482a` | Primary domain `raizenhans.my.id` + redirect 301 (www & .vercel.app); meta/SEO baru (canonical, OG/Twitter) + robots.txt + sitemap.xml |
 | 2026-12-13 | `5623734` | ✅ Domain kustom `raizenhans.my.id` LIVE & terverifikasi (Vercel + DNS Rumahweb + SSL) |
