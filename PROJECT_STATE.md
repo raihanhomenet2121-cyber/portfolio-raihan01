@@ -5,7 +5,7 @@
 > **Cara update:** minta agent: *"update PROJECT_STATE.md"*.
 
 - **Terakhir diperbarui:** 13 Desember 2026
-- **Commit terakhir:** `df55da5`
+- **Commit terakhir:** `677e1f8`
 - **Status website:** 🟢 Live (HTTP 200), deep-link SPA sudah diperbaiki
 
 ---
@@ -236,6 +236,7 @@ cmdkey /generic:git:https://github.com /user:raihanhomenet2121-cyber /pass:<TOKE
 
 | Tanggal | Commit | Perubahan |
 |---|---|---|
+| 2026-12-13 | `677e1f8` | Setup domain kustom `raizenhans.my.id`: ditambahkan ke Vercel (apex + www) & CORS Sanity; DNS Rumahweb menunggu |
 | 2026-12-13 | `df55da5` | Hapus URL LinkedIn (Contact, Footer, data profil). Channel LinkedIn kini tampil hanya jika diisi di Sanity |
 | 2026-12-13 | `4b52c18` | The Arsenal: +kategori "Cloud, Database & Storage" (Supabase, Firebase, PostgreSQL, Backblaze, Cloudinary); Technical Proficiency: +PostgreSQL 70, Flutter & Dart, Node.js & Express, C#/.NET, C++, Python |
 | 2026-12-13 | `6a939ee` | Fix deskripsi project Disaster Management: bukan Laravel, tapi Express.js + React + Supabase + Backblaze + Flutter (+ seeder khusus) |
